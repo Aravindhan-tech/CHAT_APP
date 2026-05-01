@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #0f172a;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  height: 300px;
+  overflow-y: scroll;
+  border: 1px solid gray;
+  margin: 20px;
+}
+
+li {
+  padding: 5px;
+  border-bottom: 1px solid gray;
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+}
+
+button {
+  padding: 10px;
+}
